@@ -2,7 +2,7 @@
 pragma solidity ^0.8.0;
 
 // Автоматически сгенерированный контракт: SocialFi_1022
-// Дата создания: 2026-03-03 20:22:45
+// Дата создания: 2026-12-21 03:06:57
 
 contract SocialToken {
     mapping(address => uint256) public balances;

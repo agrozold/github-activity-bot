@@ -2,7 +2,7 @@
 pragma solidity ^0.8.0;
 
 // Автоматически сгенерированный контракт: DeFi_7375
-// Дата создания: 2026-06-08 21:43:53
+// Дата создания: 2026-12-31 00:43:58
 
 contract SimpleDEX {
     mapping(address => uint256) public ethBalance;
